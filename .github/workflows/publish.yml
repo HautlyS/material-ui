@@ -47,7 +47,7 @@ jobs:
           ref: ${{ github.event_name == 'push' && github.sha || inputs.sha }}
           fetch-depth: 0 # Fetch full history for proper git operations
       - name: Prepare for publishing
-        uses: mui/mui-public/.github/actions/publish-prepare@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
+        uses: mui/mui-public/.github/actions/publish-prepare@871af29ee397968ba64be0c694c4028ba530b3f0 # master
         with:
           node-version: '22.24.0'
       - name: Publish packages
@@ -70,7 +70,7 @@ jobs:
           ref: ${{ inputs.sha }}
           fetch-depth: 0 # Fetch full history for proper git operations
       - name: Prepare for publishing
-        uses: mui/mui-public/.github/actions/publish-prepare@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
+        uses: mui/mui-public/.github/actions/publish-prepare@871af29ee397968ba64be0c694c4028ba530b3f0 # master
         with:
           node-version: '22.24.0'
       - name: Publish packages

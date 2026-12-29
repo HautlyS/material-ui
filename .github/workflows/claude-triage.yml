@@ -17,7 +17,7 @@ jobs:
       pull-requests: write
       issues: write
       id-token: write
-    uses: mui/mui-public/.github/workflows/claude-triage.yml@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
+    uses: mui/mui-public/.github/workflows/claude-triage.yml@871af29ee397968ba64be0c694c4028ba530b3f0 # master
     with:
       issue-number: ${{ github.event.issue.number }}
       mode: triage
